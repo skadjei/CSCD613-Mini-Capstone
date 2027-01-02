@@ -131,7 +131,7 @@ def part_a():
     B += [("title", "D2 · Stage 5 Part A contribution"),
           ("subtitle", "Predicting adults' annual health care spending bands (MEPS 2022)"),
           ("p", "Benoni Bright Okaikoi (GitHub bbnoni): dataset analysis and first draft. Darkwah Junior Oware (GitHub cinccinati): shared deliverable, evidence check and slides. Board issue #13."),
-          ("note", "Status: first draft for the partner check. Every number comes from the saved D2 runs in the repository (links in each caption and table). No D2 result is provisional; the D2 Stages 3–4 card is Done. Items still to confirm are listed in Section 9.")]
+          ("note", "cinccinati checked the figures and references in PR #18. The team merged the submission. Section 9 lists the remaining presentation work.")]
     B += [("h1", "1. Problem, user and objective"),
           ("p", "Health spending is highly concentrated: in MEPS 2022, 14.5% of adults spent nothing while the top 5% accounted for 44.7% of all spending. Planners, insurers and care managers usually need to know which cost band a person is likely to fall into rather than the exact dollar amount. D2 therefore predicts an adult's 2022 expenditure band (Low, Medium or High) from 20 demographic, socio-economic, insurance and health-status characteristics, without using any spending, payment or service-use variable."),
           ("p", "Objective: build a leakage-free binned-regression pipeline, compare five learners from different families under an equal tuning budget, and test how the choice of bins, feature selection and class weighting change the result.")]
@@ -217,11 +217,11 @@ def part_a():
           ("b", "Editable results table: report/D2/D2_results_table.xlsx (sheets: validation metrics, test, cut points and counts, errors crossing two bands, binning tests, continuous vs binned, balancing)."),
           ("b", "Figures with captions and sources: report/D2/figures/ (captions in report/D2/README.md)."),
           ("b", "Study slides with speaker notes: slides/D2/D2_study_slides.pptx."),
-          ("b", "Evidence: D2/results/stage4/recommendation.md and the executed notebooks in D2/.")]
+          ("b", "We reserved 20% by spending decile and used two rounds of five folds (seed 42). Each outer fold used three inner folds and 15 random search draws per learner (seed 42 + fold). Each training split fitted its own preprocessing, bins and mutual information and L1 selectors. For boosting with log K-means, selection changed macro-F1 by −0.0025 (Cliff’s δ = −0.12, Holm p = 1.00). Weighting changed it by −0.0097 (δ = −0.50, Holm p = 0.0117). See D2/README.md and D2/results/stage3/split_procedure.json.")]
     B += [("h1", "9. Checks and open items"),
           ("table", (["Check", "Who", "Status"], [
-              ["Every number and figure matches the saved D2 runs", "cinccinati (partner check)", "To do"],
-              ["Annotated references read against the original papers", "cinccinati", "To do"],
+              ["Figures checked against the saved D2 runs", "cinccinati (partner check)", "PR #18 approved"],
+              ["References checked in PR #18", "cinccinati", "PR #18 approved"],
               ["Study slides rehearsed; notes agreed", "bbnoni and cinccinati", "To do"],
           ], [3.6, 1.7, 1.2])),
           ("p", "AI assistance: this contribution was drafted with the assistance of Claude (Anthropic), an AI assistant, from the group's saved results, and checked by the D2 pair. To be listed in the report appendix.")]
@@ -308,7 +308,7 @@ def part_b():
               ["D2 (#13)", "Own row, references and figures", "Supplied (Part A)"],
               ["D3 (#14)", "Confirm references (Kansagara et al., 2011; Strack et al., 2014), missing-data handling for weight, specialty and payer code, dataset row", "Part A not yet posted; drafted from D3 results"],
               ["D4 (#15)", "Confirm references (Khosravi & Alavipanah, 2019; Belgiu & Drăguţ, 2016), licence, dataset row", "Part A not yet posted; drafted from D4 results"],
-              ["D5 (#16)", "References (Xie et al., 2019; Zhang & Zhou, 2014), HCDD citation year, dataset row", "Confirmed by D5 in #16 (PR #20); D5 results remain provisional pending their re-run"],
+              ["D5 (#16)", "References (Xie et al., 2019; Zhang & Zhou, 2014), HCDD citation year, dataset row", "D5 confirmed its row and references in #16. PR #22 reconciles the statistical differences."],
           ], [0.9, 3.6, 2.0]))]
     B += [("h1", "References"), ("refs", sorted(REFS.values(), key=lambda s: s.lower().replace("*", "")))]
     return B

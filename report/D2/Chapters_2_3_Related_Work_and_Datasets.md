@@ -148,7 +148,7 @@ HCDD harmonises the CDC BRFSS questionnaires into consistent condition labels (T
 | D2 (#13) | Own row, references and figures | Supplied (Part A) |
 | D3 (#14) | Confirm references (Kansagara et al., 2011; Strack et al., 2014), missing-data handling for weight, specialty and payer code, dataset row | Part A not yet posted; drafted from D3 results |
 | D4 (#15) | Confirm references (Khosravi & Alavipanah, 2019; Belgiu & Drăguţ, 2016), licence, dataset row | Part A not yet posted; drafted from D4 results |
-| D5 (#16) | References (Xie et al., 2019; Zhang & Zhou, 2014), HCDD citation year, dataset row | Confirmed by D5 in #16 (PR #20); D5 results remain provisional pending their re-run |
+| D5 (#16) | References (Xie et al., 2019; Zhang & Zhou, 2014), HCDD citation year, dataset row | D5 confirmed its row and references in #16. PR #22 reconciles the statistical differences. |
 
 ## References
 

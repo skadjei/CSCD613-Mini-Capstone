@@ -35,7 +35,7 @@ D5 (#16) confirmed its row on 2 January. The Part A contributions from D1 (#12),
 | D1 | References: van Klompenburg et al. (2020) and Paudel et al. (2021). Also the dataset row and Figure 3.1 |
 | D3 | References: Kansagara et al. (2011) and Strack et al. (2014). Also how weight, medical specialty and payer code were handled, and the dataset row |
 | D4 | References: Khosravi & Alavipanah (2019) and Belgiu & Drăguţ (2016). Also the dataset row |
-| D5 | Confirmed in #16 (PR #20): dataset row, both references and the citation year (Thieu, 2026). D5 results are still provisional pending their re-run |
+| D5 | Confirmed in #16 (PR #20): dataset row, both references and the citation year (Thieu, 2026). D5 Stages 3–4 are complete. See [the reconciliation](../../D5/validation/README.md) |
 
 ## Figures
 
@@ -66,9 +66,13 @@ Tested with Python 3.9.6, pandas 2.3.3, matplotlib 3.9.4, python-docx 1.2.0, pyt
 
 | Check | Reviewer | Status |
 |---|---|---|
-| Figures and tables match the saved runs | cinccinati | To do |
-| References read against the sources | cinccinati | To do |
-| Each pair confirms its Chapter 3 row | D1, D3, D4, D5 | To do |
-| Chapters sent to D3 (#14); slides sent to D4 (#15) | bbnoni | After merge |
+| Figures checked against the saved runs | cinccinati | Approved in PR #18 |
+| References checked | cinccinati | Approved in PR #18 |
+| Chapter 3 rows and references | D1, D3, D4 | Awaiting confirmation. D5 confirmed in #16 |
+| Chapters sent to D3 (#14); slides sent to D4 (#15) | bbnoni | PR #18 merged. Confirm inclusion in both final files |
 
 **AI assistance:** this material was drafted with the assistance of Claude (Anthropic), an AI assistant, from the group's saved results. Each reference was checked against its publisher, DOI or repository record on 2 January 2027. It will be listed in the report appendix.
+
+### Integration notes
+
+[PR #18](https://github.com/skadjei/CSCD613-Mini-Capstone/pull/18) records the partner approval. D3 can use the [setup and notebooks](../../D2/README.md), [split protocol](../../D2/results/stage3/split_procedure.json), [selection effects](../../D2/results/stage4/wilcoxon_all_vs_selected.csv) and [weighting effects](../../D2/results/stage4/wilcoxon_untreated_vs_balanced.csv). D4 should use slides 4–5 in the combined deck and draw on the study slides for supporting details. Codex assisted with review and these integration edits.

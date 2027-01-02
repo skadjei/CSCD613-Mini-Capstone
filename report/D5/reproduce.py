@@ -105,7 +105,7 @@ if args.rerun_results:
     rerun_config=json.loads((rerun/"stage4/selection.json").read_text())
     print("Full development selection matches",saved_config==rerun_config)
 report=summary.sort_values("macro_f1_mean",ascending=False).reset_index()
-report.insert(0,"status","Provisional")
+report.insert(0,"status","Approved reference")
 report.insert(4,"outer_folds",10)
 report.insert(5,"input_count",report.features.map({"all":12,"selected":8}))
 report.to_csv(HERE/"D5_validation.csv",index=False,encoding="utf-8-sig",float_format="%.10f")
@@ -131,7 +131,7 @@ def graph(values,names,units,name,tag,xmax,ticks,fmt,labels,err=None):
     for i,label in enumerate(labels):
         ax.text(values[i]+(0 if err is None else err[i])+.014*xmax,i,label,va="center",fontsize=11,weight="bold")
     ax.set_xlabel(units,labelpad=9,fontsize=11)
-    fig.text(.245,.94,"D5    /    PROVISIONAL",fontsize=10,weight="bold",color="#9A3C25")
+    fig.text(.245,.94,"D5    /    APPROVED REFERENCE",fontsize=10,weight="bold",color="#9A3C25")
     fig.savefig(folder/name,facecolor="white",metadata={"Software":"Matplotlib"})
     plt.close(fig)
 a=labels.sort_values("sample_prevalence",ascending=False)
