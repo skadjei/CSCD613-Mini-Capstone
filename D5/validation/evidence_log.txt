@@ -1,0 +1,29 @@
+stage3/fold_scores.csv rows 200 changed 69 max 0.018250000000000002 vs first rerun 0
+stage4/metrics_by_fold.csv rows 200 changed 69 max 0.018250000000000002 vs first rerun 0
+stage4/summary.csv rows 20 changed 15 max 0.003351172033631211 vs first rerun 0
+model     features  policy      
+Boosting  all       original        0.500588
+                    undersampled    0.500289
+Forest    all       original        0.498268
+                    undersampled    0.498112
+Name: macro_f1_mean, dtype: float64
+model     features  policy      
+Boosting  all       original        0.500588
+                    undersampled    0.500289
+Forest    all       undersampled    0.498240
+                    original        0.498213
+Name: macro_f1_mean, dtype: float64
+max mean macro 0.0002934836644828964 winner 0.0
+stage4/per_label_by_fold.csv rows 1200 changed 290 max 3787.0 vs first rerun 0
+new candidate 3 thresholds 48
+changed by learner {'Bernoulli': 2, 'Boosting': 2, 'Forest': 40, 'Logistic': 7, 'Tree': 18}
+gate_passed changes 0
+passes_05 changes 0
+feature_list changes 0
+stage 2 27 code cells 7 charts
+stage 3 5 code cells 0 charts
+stage 4 11 code cells 9 charts
+plots 9
+holdout []
+Nemenyi changes 3
+plot set equal True

@@ -1,0 +1,5 @@
+features,policy,blocks,friedman,p_asymptotic,p_permutation,kendall_w,critical_difference,p_holm,gate_passed
+all,original,10,39.28,6.097700205295569e-08,2e-05,0.982,1.9288277551893118,8e-05,True
+all,undersampled,10,40.0,4.328422607120966e-08,2e-05,1.0,1.9288277551893118,8e-05,True
+selected,original,10,40.0,4.328422607120966e-08,2e-05,1.0,1.9288277551893118,8e-05,True
+selected,undersampled,10,39.28,6.097700205295569e-08,2e-05,0.982,1.9288277551893118,8e-05,True
