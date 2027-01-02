@@ -1,6 +1,6 @@
 # Speaking notes for slides 10, 11, 13 and 14
 
-These four inserts fit the shared 15-slide deck. D4 supplies slide 12. The proposed split gives both D5 partners a speaking role. Allow about 3 minutes in total. All D5 figures remain provisional until the independent check is recorded.
+These four inserts fit the shared 15-slide deck. D4 supplies slide 12. The proposed split gives both D5 partners a speaking role. Allow about 3 minutes in total. Use the approved D5 scores and note the sensitivity of three undersampled comparisons in PR #22.
 
 ## Slide 10 · Legacywave1 · 40 seconds
 
@@ -21,7 +21,7 @@ F1 combines precision, the share of positive predictions that were correct, with
 
 If we get five labels right and one wrong, exact match is zero for that person. Hamming loss counts one mistake in six. We chose cutoffs on inner training folds only.
 
-Boosting gained 0.0040 over logistic regression. The forest comparison was inconclusive. The January rerun kept the test closed. The winning scores matched across all ten folds, and a teammate still needs to investigate the other differences.
+Boosting gained 0.0040 over logistic regression. The forest comparison was inconclusive. The January rerun kept the test closed. All 70 winning scores matched. Of 200 fold rows, 69 differed elsewhere. PR #22 traced three changed Nemenyi decisions to rank swaps under undersampling. The underlying score variation remains unexplained.
 
 - [Validation metrics](https://github.com/skadjei/CSCD613-Mini-Capstone/blob/b435fac8eafc3a2030b0ba55a50f9065f4661625/D5/results/stage4/summary.csv)
 - [Original holdout](https://github.com/skadjei/CSCD613-Mini-Capstone/blob/b435fac8eafc3a2030b0ba55a50f9065f4661625/D5/results/stage4/holdout_metrics.csv)
@@ -48,7 +48,7 @@ In D4, nearby pixels can make a random split look more reliable than it is on ne
 
 For health studies, validate the decision that the score is meant to support. In D3 the original test generated 3,357 false alerts. Staff capacity matters.
 
-For D5, excluding people with incomplete outcomes raised hypertension prevalence by 3.12 percentage points. Before transfer, check groups with different access to care and complete the independent validation review.
+For D5, excluding people with incomplete outcomes raised hypertension prevalence by 3.12 percentage points. Before transfer, check groups with different access to care and repeat the study in a new survey year.
 
 - [D1 test](https://github.com/skadjei/CSCD613-Mini-Capstone/blob/b435fac8eafc3a2030b0ba55a50f9065f4661625/D1/results/stage4/final_test_scores.csv)
 - [D2 bands](https://github.com/skadjei/CSCD613-Mini-Capstone/blob/b435fac8eafc3a2030b0ba55a50f9065f4661625/D2/README.md)
