@@ -1,0 +1,4 @@
+features,policy,model_a,model_b,approved_absolute_rank_gap,approved_mean_f1_a_minus_b,approved_p_nemenyi,approved_exceeds_cd,approved_gate_passed,approved_supported_in_panel,new_absolute_rank_gap,new_mean_f1_a_minus_b,new_p_nemenyi,new_exceeds_cd,new_gate_passed,new_supported_in_panel
+all,undersampled,Logistic,Boosting,1.9,-0.0035835314308065,0.0558680845875488,False,True,False,2.0,-0.003581922110033,0.0376960682205416,True,True,True
+all,undersampled,Tree,Forest,1.9,-0.0081620777463927,0.0558680845875488,False,True,False,2.0,-0.0082749355100537,0.0376960682205416,True,True,True
+selected,undersampled,Tree,Forest,2.1,-0.0076155680941168,0.02484121553783,True,True,True,1.9,-0.0074797907901633,0.0558680845875488,False,True,False
